@@ -1,0 +1,47 @@
+HELP.md
+target/
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+
+# Terraform'un geçici çalışma klasörü
+.terraform/
+
+# Terraform'un durum takip dosyaları (İçinde sunucu şifreleri açık kaynaklı durur)
+*.tfstate
+*.tfstate.*
+
+# Kişisel şifreleri yazacağımız değişken dosyası (Kesinlikle gitmemeli!)
+*.tfvars
+*.tfvars.json
+
+# Terraform log dosyaları
+*.log

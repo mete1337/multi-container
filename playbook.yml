@@ -1,0 +1,25 @@
+---
+- name: Setup Docker on Todo Server
+  hosts: todo_servers
+  become: yes # Komutları 'root' (yönetici) yetkisiyle çalıştır demek
+
+  tasks:
+    - name: Update apt packages
+      apt:
+        update_cache: yes
+
+    - name: Install Docker
+      apt:
+        name: docker.io
+        state: present
+
+    - name: Install Docker Compose
+      apt:
+        name: docker-compose-v2
+        state: present
+
+    - name: Ensure Docker is running
+      systemd:
+        name: docker
+        state: started
+        enabled: yes
